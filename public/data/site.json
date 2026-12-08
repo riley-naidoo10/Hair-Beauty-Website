@@ -1,0 +1,28 @@
+{
+  "brand": {
+    "name": "AHABA Awards",
+    "shortName": "AHABA",
+    "descriptor": "Afrika Hair and Beauty Awards",
+    "provisional": false,
+    "reviewNotice": "",
+    "tagline": "Beauty takes the stage.",
+    "monogram": "A",
+    "logo": "assets/images/ahaba-logo.webp"
+  },
+  "contact": {
+    "email": null,
+    "phone": null,
+    "address": null,
+    "socials": [],
+    "formEndpoint": "https://api.web3forms.com/submit",
+    "web3formsAccessKey": "8fc36ae8-860b-4000-914c-b08762e3e07c",
+    "attachmentMaxBytes": 5000000,
+    "attachmentsEnabled": true
+  },
+  "seo": {
+    "productionOrigin": "https://ahabawards.com",
+    "indexable": false,
+    "analyticsId": null
+  },
+  "copyrightYear": 2026
+}

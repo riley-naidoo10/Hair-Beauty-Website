@@ -1,0 +1,668 @@
+[
+  {
+    "id": "client-004",
+    "original": "Afrika Hair And Beauty Awards 4.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 4.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 16907261,
+    "curated": true
+  },
+  {
+    "id": "client-010",
+    "original": "Afrika Hair And Beauty Awards 10.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 10.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13739782,
+    "curated": true
+  },
+  {
+    "id": "client-016",
+    "original": "Afrika Hair And Beauty Awards 16.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 16.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 14524428,
+    "curated": true
+  },
+  {
+    "id": "client-022",
+    "original": "Afrika Hair And Beauty Awards 22.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 22.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 18044354,
+    "curated": true
+  },
+  {
+    "id": "client-027",
+    "original": "Afrika Hair And Beauty Awards 27.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 27.jpg",
+    "width": 5597,
+    "height": 3731,
+    "bytes": 15289596,
+    "curated": true
+  },
+  {
+    "id": "client-029",
+    "original": "Afrika Hair And Beauty Awards 29.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 29.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 14300661,
+    "curated": true
+  },
+  {
+    "id": "client-035",
+    "original": "Afrika Hair And Beauty Awards 35.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 35.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14538344,
+    "curated": true
+  },
+  {
+    "id": "client-037",
+    "original": "Afrika Hair And Beauty Awards 37.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 37.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13521641,
+    "curated": true
+  },
+  {
+    "id": "client-045",
+    "original": "Afrika Hair And Beauty Awards 45.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 45.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 12898830,
+    "curated": true
+  },
+  {
+    "id": "client-050",
+    "original": "Afrika Hair And Beauty Awards 50.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 50.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14308448,
+    "curated": true
+  },
+  {
+    "id": "client-055",
+    "original": "Afrika Hair And Beauty Awards 55.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 55.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14148481,
+    "curated": true
+  },
+  {
+    "id": "client-057",
+    "original": "Afrika Hair And Beauty Awards 57.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 57.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 12989483,
+    "curated": true
+  },
+  {
+    "id": "client-063",
+    "original": "Afrika Hair And Beauty Awards 63.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 63.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 15960680,
+    "curated": true
+  },
+  {
+    "id": "client-067",
+    "original": "Afrika Hair And Beauty Awards 67.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 67.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 15989732,
+    "curated": true
+  },
+  {
+    "id": "client-069",
+    "original": "Afrika Hair And Beauty Awards 69.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 69.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14176447,
+    "curated": true
+  },
+  {
+    "id": "client-077",
+    "original": "Afrika Hair And Beauty Awards 77.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 77.jpg",
+    "width": 5597,
+    "height": 3731,
+    "bytes": 15873942,
+    "curated": true
+  },
+  {
+    "id": "client-079",
+    "original": "Afrika Hair And Beauty Awards 79.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 79.jpg",
+    "width": 5597,
+    "height": 3731,
+    "bytes": 14141357,
+    "curated": true
+  },
+  {
+    "id": "client-083",
+    "original": "Afrika Hair And Beauty Awards 83.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 83.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14887113,
+    "curated": true
+  },
+  {
+    "id": "client-092",
+    "original": "Afrika Hair And Beauty Awards 92.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 92.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14068475,
+    "curated": true
+  },
+  {
+    "id": "client-111",
+    "original": "Afrika Hair And Beauty Awards 111.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 111.jpg",
+    "width": 3209,
+    "height": 4814,
+    "bytes": 10737147,
+    "curated": true
+  },
+  {
+    "id": "client-112",
+    "original": "Afrika Hair And Beauty Awards 112.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 112.jpg",
+    "width": 3356,
+    "height": 5035,
+    "bytes": 11208928,
+    "curated": true
+  },
+  {
+    "id": "client-118",
+    "original": "Afrika Hair And Beauty Awards 118.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 118.jpg",
+    "width": 3108,
+    "height": 4663,
+    "bytes": 9930028,
+    "curated": true
+  },
+  {
+    "id": "client-124",
+    "original": "Afrika Hair And Beauty Awards 124.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 124.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13977053,
+    "curated": true
+  },
+  {
+    "id": "client-136",
+    "original": "Afrika Hair And Beauty Awards 136.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 136.jpg",
+    "width": 3231,
+    "height": 4847,
+    "bytes": 10166715,
+    "curated": true
+  },
+  {
+    "id": "client-142",
+    "original": "Afrika Hair And Beauty Awards 142.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 142.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 18302400,
+    "curated": true
+  },
+  {
+    "id": "client-147",
+    "original": "Afrika Hair And Beauty Awards 147.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 147.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 16302812,
+    "curated": true
+  },
+  {
+    "id": "client-149",
+    "original": "Afrika Hair And Beauty Awards 149.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 149.jpg",
+    "width": 3356,
+    "height": 5034,
+    "bytes": 10221442,
+    "curated": true
+  },
+  {
+    "id": "client-152",
+    "original": "Afrika Hair And Beauty Awards 152.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 152.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 12741851,
+    "curated": true
+  },
+  {
+    "id": "client-157",
+    "original": "Afrika Hair And Beauty Awards 157.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 157.jpg",
+    "width": 3291,
+    "height": 4937,
+    "bytes": 11027316,
+    "curated": true
+  },
+  {
+    "id": "client-161",
+    "original": "Afrika Hair And Beauty Awards 161.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 161.jpg",
+    "width": 3397,
+    "height": 5096,
+    "bytes": 12386934,
+    "curated": true
+  },
+  {
+    "id": "client-165",
+    "original": "Afrika Hair And Beauty Awards 165.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 165.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 12511011,
+    "curated": true
+  },
+  {
+    "id": "client-167",
+    "original": "Afrika Hair And Beauty Awards 167.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 167.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 12928569,
+    "curated": true
+  },
+  {
+    "id": "client-168",
+    "original": "Afrika Hair And Beauty Awards 168.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 168.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 11999639,
+    "curated": true
+  },
+  {
+    "id": "client-171",
+    "original": "Afrika Hair And Beauty Awards 171.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 171.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 15165822,
+    "curated": true
+  },
+  {
+    "id": "client-174",
+    "original": "Afrika Hair And Beauty Awards 174.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 174.jpg",
+    "width": 3563,
+    "height": 5345,
+    "bytes": 13719827,
+    "curated": true
+  },
+  {
+    "id": "client-176",
+    "original": "Afrika Hair And Beauty Awards 176.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 176.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13383830,
+    "curated": true
+  },
+  {
+    "id": "client-182",
+    "original": "Afrika Hair And Beauty Awards 182.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 182.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14700506,
+    "curated": true
+  },
+  {
+    "id": "client-188",
+    "original": "Afrika Hair And Beauty Awards 188.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 188.jpg",
+    "width": 3532,
+    "height": 5299,
+    "bytes": 14714529,
+    "curated": false
+  },
+  {
+    "id": "client-190",
+    "original": "Afrika Hair And Beauty Awards 190.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 190.jpg",
+    "width": 3438,
+    "height": 5158,
+    "bytes": 11506588,
+    "curated": true
+  },
+  {
+    "id": "client-194",
+    "original": "Afrika Hair And Beauty Awards 194.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 194.jpg",
+    "width": 3392,
+    "height": 5088,
+    "bytes": 11320392,
+    "curated": true
+  },
+  {
+    "id": "client-198",
+    "original": "Afrika Hair And Beauty Awards 198.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 198.jpg",
+    "width": 3231,
+    "height": 4846,
+    "bytes": 11679079,
+    "curated": true
+  },
+  {
+    "id": "client-201",
+    "original": "Afrika Hair And Beauty Awards 201.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 201.jpg",
+    "width": 3461,
+    "height": 5191,
+    "bytes": 12480713,
+    "curated": true
+  },
+  {
+    "id": "client-214",
+    "original": "Afrika Hair And Beauty Awards 214.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 214.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 15629024,
+    "curated": true
+  },
+  {
+    "id": "client-217",
+    "original": "Afrika Hair And Beauty Awards 217.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 217.jpg",
+    "width": 3215,
+    "height": 4823,
+    "bytes": 11655195,
+    "curated": true
+  },
+  {
+    "id": "client-221",
+    "original": "Afrika Hair And Beauty Awards 221.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 221.jpg",
+    "width": 3222,
+    "height": 4833,
+    "bytes": 11560464,
+    "curated": true
+  },
+  {
+    "id": "client-222",
+    "original": "Afrika Hair And Beauty Awards 222.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 222.jpg",
+    "width": 3107,
+    "height": 4661,
+    "bytes": 10853841,
+    "curated": true
+  },
+  {
+    "id": "client-224",
+    "original": "Afrika Hair And Beauty Awards 224.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 224.jpg",
+    "width": 3355,
+    "height": 5033,
+    "bytes": 12266412,
+    "curated": true
+  },
+  {
+    "id": "client-226",
+    "original": "Afrika Hair And Beauty Awards 226.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 226.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 15385821,
+    "curated": true
+  },
+  {
+    "id": "client-228",
+    "original": "Afrika Hair And Beauty Awards 228.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 228.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 15216719,
+    "curated": true
+  },
+  {
+    "id": "client-242",
+    "original": "Afrika Hair And Beauty Awards 242.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 242.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 18857638,
+    "curated": true
+  },
+  {
+    "id": "client-245",
+    "original": "Afrika Hair And Beauty Awards 245.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 245.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 15393156,
+    "curated": true
+  },
+  {
+    "id": "client-248",
+    "original": "Afrika Hair And Beauty Awards 248.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 248.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13287025,
+    "curated": true
+  },
+  {
+    "id": "client-250",
+    "original": "Afrika Hair And Beauty Awards 250.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 250.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14071957,
+    "curated": true
+  },
+  {
+    "id": "client-251",
+    "original": "Afrika Hair And Beauty Awards 251.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 251.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 14540330,
+    "curated": true
+  },
+  {
+    "id": "client-256",
+    "original": "Afrika Hair And Beauty Awards 256.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 256.jpg",
+    "width": 3723,
+    "height": 5585,
+    "bytes": 14203363,
+    "curated": true
+  },
+  {
+    "id": "client-258",
+    "original": "Afrika Hair And Beauty Awards 258.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 258.jpg",
+    "width": 3724,
+    "height": 5586,
+    "bytes": 13401191,
+    "curated": true
+  },
+  {
+    "id": "client-259",
+    "original": "Afrika Hair And Beauty Awards 259.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 259.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 18365055,
+    "curated": true
+  },
+  {
+    "id": "client-264",
+    "original": "Afrika Hair And Beauty Awards 264.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 264.jpg",
+    "width": 3724,
+    "height": 5586,
+    "bytes": 13621875,
+    "curated": true
+  },
+  {
+    "id": "client-271",
+    "original": "Afrika Hair And Beauty Awards 271.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 271.jpg",
+    "width": 3724,
+    "height": 5586,
+    "bytes": 13591563,
+    "curated": true
+  },
+  {
+    "id": "client-280",
+    "original": "Afrika Hair And Beauty Awards 280.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 280.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 14412436,
+    "curated": true
+  },
+  {
+    "id": "client-283",
+    "original": "Afrika Hair And Beauty Awards 283.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 283.jpg",
+    "width": 3723,
+    "height": 5585,
+    "bytes": 13076301,
+    "curated": true
+  },
+  {
+    "id": "client-288",
+    "original": "Afrika Hair And Beauty Awards 288.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 288.jpg",
+    "width": 5597,
+    "height": 3731,
+    "bytes": 17132004,
+    "curated": true
+  },
+  {
+    "id": "client-289",
+    "original": "Afrika Hair And Beauty Awards 289.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 289.jpg",
+    "width": 3731,
+    "height": 5597,
+    "bytes": 13679270,
+    "curated": true
+  },
+  {
+    "id": "client-293",
+    "original": "Afrika Hair And Beauty Awards 293.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 293.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 14574438,
+    "curated": true
+  },
+  {
+    "id": "client-297",
+    "original": "Afrika Hair And Beauty Awards 297.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 297.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 16863464,
+    "curated": true
+  },
+  {
+    "id": "client-299",
+    "original": "Afrika Hair And Beauty Awards 299.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 299.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 17111023,
+    "curated": true
+  },
+  {
+    "id": "client-301",
+    "original": "Afrika Hair And Beauty Awards 301.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 301.jpg",
+    "width": 3723,
+    "height": 5585,
+    "bytes": 15154935,
+    "curated": true
+  },
+  {
+    "id": "client-306",
+    "original": "Afrika Hair And Beauty Awards 306.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 306.jpg",
+    "width": 3723,
+    "height": 5585,
+    "bytes": 15892657,
+    "curated": true
+  },
+  {
+    "id": "client-309",
+    "original": "Afrika Hair And Beauty Awards 309.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 309.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 17971663,
+    "curated": true
+  },
+  {
+    "id": "client-313",
+    "original": "Afrika Hair And Beauty Awards 313.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 313.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 17513069,
+    "curated": true
+  },
+  {
+    "id": "client-328",
+    "original": "Afrika Hair And Beauty Awards 328.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 328.jpg",
+    "width": 3840,
+    "height": 5760,
+    "bytes": 17466606,
+    "curated": true
+  },
+  {
+    "id": "client-338",
+    "original": "Afrika Hair And Beauty Awards 338.jpg",
+    "sourcePath": "assets/client-originals/Afrika Hair And Beauty Awards 338.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 19984274,
+    "curated": true
+  },
+  {
+    "id": "client-od1",
+    "original": "OD1.jpg",
+    "sourcePath": "assets/client-originals/OD1.jpg",
+    "width": 5760,
+    "height": 3840,
+    "bytes": 16288387,
+    "curated": true
+  },
+  {
+    "id": "client-od2",
+    "original": "OD2.jpg",
+    "sourcePath": "assets/client-originals/OD2.jpg",
+    "width": 5551,
+    "height": 3700,
+    "bytes": 16110612,
+    "curated": false
+  }
+]
